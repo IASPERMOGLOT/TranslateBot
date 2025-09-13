@@ -1,0 +1,6 @@
+.env
+.env.local
+*.env
+.env.production
+.env.development__pycache__/
+*.pyc
