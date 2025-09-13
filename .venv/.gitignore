@@ -4,3 +4,4 @@
 .env.production
 .env.development__pycache__/
 *.pyc
+.env
